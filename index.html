@@ -86,6 +86,7 @@ details{border-top:1px solid var(--linea);padding:12px 0}details:last-of-type{bo
 <details><summary data-t="d3"></summary><p data-t="d3r"></p></details>
 <details><summary data-t="d4"></summary><p data-t="d4r"></p></details>
 <p class="legal" data-t="legal"></p>
+<p class="legal" data-t="visitas"></p>
 </main>
 <script>
 // Núcleo del parcheador: todo se calcula en este equipo. Sin dependencias.
@@ -364,6 +365,7 @@ d2:'¿De dónde saco la TU2?',d2r:'Descárgala de la web de XboxUnity: busca el 
 d3:'Dice que la versión no coincide',d3r:'El parche solo vale para la versión del juego con la que se hizo. Comprueba que el <code>default.xex</code> es el original y que la actualización es la 2 de este juego. Si los dos lo son, tu edición es distinta y todavía no es compatible.',
 d4:'¿Cómo lo desinstalo?',d4r:'Borra <code>default.xex</code>, <code>PGR4_calidad.xex</code> y <code>fondo.png</code>, y cambia el nombre de <code>olddefault.xex</code> a <code>default.xex</code>.',
 legal:'Mod de aficionado, gratuito y sin garantía: haz copia de seguridad. Este parcheador no incluye el juego; necesitas tu propia copia. Los archivos que genera contienen partes del juego: son para tu consola, no los compartas. Sin relación con Microsoft, Bizarre Creations ni Xbox. Prohibida su venta.',
+visitas:'Esta web cuenta las visitas con GoatCounter, sin cookies.',
 leyendo:'Leyendo…',v_xex:'Correcto: ',v_tu:'Correcta: ',v_img:'Lista: ',trab:'Trabajando… tarda unos segundos.',hecho:'Mod creado y comprobado.',hecho2:'Mod creado. Tu default.xex tenía una cabecera algo distinta de la esperada, pero el juego es el mismo.',
 e_noxex:'No es un default.xex de juego válido.',e_notu:'No es una actualización de Project Gotham Racing 4.',e_otro:'Es una actualización de otro juego.',e_ya:'Es el del mod. Usa el original (olddefault.xex).',e_version:'El default.xex y la actualización no encajan. Mira "Dice que la versión no coincide".',e_danado:'Un archivo está dañado. Vuelve a copiarlo.',e_datos:'Un archivo está dañado o no es compatible.',e_img:'No se puede abrir esta imagen. Prueba con PNG o JPG.',e_nada:'No reconozco este archivo: ',e_nav:'Este navegador es demasiado antiguo. Usa una versión reciente de Chrome, Edge o Firefox.',e_x:'Ha fallado: '},
 en:{titulo:'PGR4 at <b>60 FPS</b>',intro:'Patcher for RGH and JTAG Xbox 360 consoles. It builds the mod from your own copy of the game. Everything runs on your device, be it a computer, tablet or phone: your files are not sent anywhere.',
@@ -377,6 +379,7 @@ d2:'Where do I get TU2?',d2r:'Download it from the XboxUnity website: search for
 d3:'It says the version does not match',d3r:'The patch only works with the game version it was made for. Check that <code>default.xex</code> is the original and that the update is number 2 for this game. If both are right, your edition is different and not supported yet.',
 d4:'How do I uninstall it?',d4r:'Delete <code>default.xex</code>, <code>PGR4_calidad.xex</code> and <code>fondo.png</code>, then rename <code>olddefault.xex</code> back to <code>default.xex</code>.',
 legal:'Free fan-made mod with no warranty: make a backup. This patcher does not include the game; you need your own copy. The files it creates contain parts of the game: they are for your console, do not share them. Not affiliated with Microsoft, Bizarre Creations or Xbox. Not for sale.',
+visitas:'This site counts visits with GoatCounter, without cookies.',
 leyendo:'Reading…',v_xex:'OK: ',v_tu:'OK: ',v_img:'Ready: ',trab:'Working… this takes a few seconds.',hecho:'Mod built and verified.',hecho2:'Mod built. Your default.xex had a slightly different header than expected, but the game is the same.',
 e_noxex:'This is not a valid game default.xex.',e_notu:'This is not a Project Gotham Racing 4 title update.',e_otro:'This title update is for another game.',e_ya:'This is the mod\'s file. Use the original (olddefault.xex).',e_version:'default.xex and the title update do not match. See "It says the version does not match".',e_danado:'A file is damaged. Copy it again.',e_datos:'A file is damaged or not supported.',e_img:'This picture cannot be opened. Try PNG or JPG.',e_nada:'File not recognised: ',e_nav:'This browser is too old. Use a recent Chrome, Edge or Firefox.',e_x:'Failed: '}};
 const $=s=>document.querySelector(s),est={xex:null,tu:null,img:null},lin={xex:null,tu:null,img:null};let L=(navigator.language||'en').toLowerCase().startsWith('es')?'es':'en',avi=null,url=null,ocupado=false;
@@ -434,5 +437,6 @@ addEventListener('drop',e=>{e.preventDefault();$('#suelta').classList.remove('en
 $('#parchea').onclick=parchea;pinta();
 try{new DecompressionStream('deflate-raw');new CompressionStream('deflate')}catch(e){ocupado=true;di('mal','e_nav')}
 </script>
+<script data-goatcounter="https://pgr4mod.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
